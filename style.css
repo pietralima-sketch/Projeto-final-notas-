@@ -1,0 +1,48 @@
+*{
+  
+    margin: 0%;
+    padding: 0%;
+    
+}
+
+body {
+    background: linear-gradient(
+
+        135deg,
+        #E7F0FC 0%,
+        #D8E3F5 50%,
+        #E8E5F4 100%
+    );
+    font-family: 'oswald', sans-serif;
+}
+
+header {
+  
+  background: linear-gradient(
+
+  90deg,
+  #8EAFE9 0%,
+   #66508A 100%
+  );
+}
+h1{
+font-family: 'Amatic SC', cursive;
+font-weight: 700px;
+font-size: 40px;
+letter-spacing: 3px;
+text-align: center;
+color: black;
+text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.15);
+display: flex;
+justify-content: center;
+align-items: center;
+position: relative;
+top: 45px;
+}
+img{
+  width: 100px;
+  height: 95px;
+  position: relative;
+  top: -30px;
+
+}

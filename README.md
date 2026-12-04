@@ -215,3 +215,12 @@ Os elementos precisam ter os seguintes IDs:
 9. Criar a função para calcular a média.
 10. Criar a função para salvar os estudantes no localStorage.
 11. Mostrar os estudantes quando o site for carregado.
+
+
+
+<div class="media">
+            <section>
+                <h3>Média das Notas</h3>
+                <span id="media">0</span>
+            </section>
+        </div>

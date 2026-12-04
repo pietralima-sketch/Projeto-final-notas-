@@ -44,7 +44,7 @@ Os elementos precisam ter os seguintes IDs:
 - id="nome" — campo do nome do estudante.
 - id="nota" — campo da nota.
 - id="curso" — campo da matéria.
-- id="adicionar" — botão para adicionar ou editar.
+- id="adicionar" — botão para adicionar ou editar. 
 - id="cancelar" — botão para cancelar.
 - id="tabelaNotas" — local onde os estudantes aparecem.
 - id="media" — local onde aparece a média das notas.

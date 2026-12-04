@@ -129,3 +129,54 @@ cursor: pointer;
 transform: scale(1.1);
 font-weight: bold;
 }
+table, thead, td,tr {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+.tabela h2{
+  text-align: center;
+  font-family: 'oswald', sans-serif;
+  font-size: 20px;
+  position: relative;
+  left: -45px;
+}
+.tabela{
+  padding: 10px;
+  text-align: left;
+  position: relative;
+  top: 25px;
+}
+thead{
+  background: linear-gradient(
+
+    90deg,
+         hsl(213, 27%, 66%) 0%,
+        #AFCBF5 100%
+      
+    );
+    height: 40px;
+    color: #000000;
+    padding: 20px;
+    border: none;
+    border-bottom: 1px solid hsl(0, 0%, 0%);
+    width: 100%;
+}
+tbody{
+  background-color: white;
+}
+tbody tr{
+
+  border-bottom: 1px solid #ddd;
+}
+tbody td{
+
+  padding: 15px;
+  text-align: center;
+  color: #333;
+  font-size: 16px;
+}
+tbody tr:last-child{
+  border-bottom: none;
+}
+

@@ -218,9 +218,3 @@ Os elementos precisam ter os seguintes IDs:
 
 
 
-<div class="media">
-            <section>
-                <h3>Média das Notas</h3>
-                <span id="media">0</span>
-            </section>
-        </div>

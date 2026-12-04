@@ -179,4 +179,17 @@ tbody td{
 tbody tr:last-child{
   border-bottom: none;
 }
+.media{
+  position: relative;
+  top: 20px;
+  left: 50px;
+  font-weight: bold;
+  font-size: 20px;
+}
+#media{
+
+  margin-left: 200px;
+  position: relative;
+  top: -22px;
+}
 
